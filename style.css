@@ -1,0 +1,24 @@
+:root{--bg:#f0f4fc;--navy:#0c2a66}
+body{display:flex;min-height:100vh}
+aside{width:13.5rem;flex:none;background:var(--navy);color:#fff;padding:1rem .7rem;position:sticky;top:0;height:100vh}
+aside h3{margin:0;text-align:center}aside>small{display:block;text-align:center;margin-bottom:1rem}
+aside button{display:block;width:100%;text-align:left;background:none;border:0;color:#fff;margin:.3rem 0}aside button.aktif{background:#1c4ca8}
+.wrap{flex:1;min-width:0}header{background:var(--card);color:var(--fg);border:0}
+header .hd{display:flex;justify-content:space-between;align-items:center;gap:.6rem;max-width:72rem}
+main{max-width:72rem}
+.dash{display:grid;grid-template-columns:minmax(0,1fr) 17rem;gap:1rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}.stats .card{margin:0}.stats b{display:block;font-size:1.6rem}
+.hero{background:linear-gradient(120deg,#0c2a66,#2457b8);color:#fff;border-radius:18px;padding:1.3rem;position:relative;overflow:hidden;margin:.8rem 0}
+.hero h2{margin:0}.hero em{color:#ffd36b;font-style:normal}
+.hero:after{content:'';position:absolute;right:1.5rem;top:1.2rem;width:7rem;height:4.4rem;background:linear-gradient(#d3262f 50%,#fff 50%);border-radius:4px 14px 4px 14px;transform:rotate(-6deg)}
+.hero button{background:#d3262f;color:#fff;border:0;font-weight:700}
+.top{display:grid;grid-template-columns:3rem 1fr;gap:.2rem .8rem;border-radius:16px}.top .ic{grid-row:span 2;width:3rem;height:3rem;border-radius:50%;background:#1c4ca8;display:grid;place-items:center;font-size:1.4rem}.top .bar{grid-column:1/-1}
+input{font:inherit;width:100%;padding:.7rem;margin:.3rem 0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--fg)}
+footer{text-align:center;color:var(--mut);padding:1rem 1rem 6rem;font-size:.85rem}
+.kuis aside,.kuis footer,.tamu aside{display:none}
+@media(max-width:900px){.dash{grid-template-columns:1fr}.hero:after{opacity:.35}}
+@media(max-width:700px){body{display:block}.hd small{display:none}
+aside{position:fixed;top:auto;bottom:0;left:0;right:0;width:auto;height:auto;display:flex;z-index:5;padding:.3rem .2rem calc(.3rem + env(safe-area-inset-bottom))}
+aside h3,aside>small{display:none}aside button{flex:1;text-align:center;font-size:.7rem;padding:.3rem;margin:0}
+.stats{gap:.4rem}.stats .card{padding:.6rem;font-size:.75rem}.stats b{font-size:1.15rem}}
+header .hd>div{margin:0}
