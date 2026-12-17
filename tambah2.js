@@ -194,193 +194,1137 @@ window.EKSTRA=[
 {
 "c": "TIU",
 "t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 45 × 13 − 5 × 38 adalah…",
+"s": "persen",
+"q": "40% dari 480 adalah…",
 "o": [
-"395",
-"434",
-"317",
-"473",
-"356"
+"192",
+"173",
+"212",
+"211",
+"249"
 ],
 "a": 0,
-"e": "Kali lebih dulu: 585 − 190 = 395.",
+"e": "40/100 × 480 = 192.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 36 × 7 − 11 × 9 adalah…",
+"s": "persen",
+"q": "60% dari 460 adalah…",
 "o": [
-"153",
-"198",
-"169",
-"123",
-"168"
+"276",
+"330",
+"222",
+"249",
+"357"
 ],
 "a": 0,
-"e": "Kali lebih dulu: 252 − 99 = 153.",
+"e": "60/100 × 460 = 276.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 45 × 5 − 11 × 8 adalah…",
+"s": "persen",
+"q": "10% dari 740 adalah…",
 "o": [
-"137",
-"151",
-"111",
-"176",
-"163"
+"74",
+"60",
+"67",
+"81",
+"88"
 ],
 "a": 0,
-"e": "Kali lebih dulu: 225 − 88 = 137.",
+"e": "10/100 × 740 = 74.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 30 × 5 − 8 × 35 adalah…",
-"o": [
-"-130",
-"-117",
-"-156",
-"-91",
-"-116"
-],
-"a": 0,
-"e": "Kali lebih dulu: 150 − 280 = -130.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 13 × 17 − 11 × 47 adalah…",
-"o": [
-"-296",
-"-267",
-"-238",
-"-266",
-"-354"
-],
-"a": 0,
-"e": "Kali lebih dulu: 221 − 517 = -296.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 30 × 3 − 9 × 35 adalah…",
-"o": [
-"-225",
-"-202",
-"-247",
-"-159",
-"-181"
-],
-"a": 0,
-"e": "Kali lebih dulu: 90 − 315 = -225.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 46 × 6 − 2 × 7 adalah…",
-"o": [
-"262",
-"314",
-"210",
-"288",
-"340"
-],
-"a": 0,
-"e": "Kali lebih dulu: 276 − 14 = 262.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 20 × 16 − 12 × 15 adalah…",
-"o": [
-"140",
-"168",
-"126",
-"182",
-"112"
-],
-"a": 0,
-"e": "Kali lebih dulu: 320 − 180 = 140.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 13 × 14 − 4 × 26 adalah…",
+"s": "persen",
+"q": "10% dari 780 adalah…",
 "o": [
 "78",
-"99",
-"71",
 "64",
+"86",
+"99",
+"92"
+],
+"a": 0,
+"e": "10/100 × 780 = 78.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "75% dari 440 adalah…",
+"o": [
+"330",
+"363",
+"264",
+"364",
+"429"
+],
+"a": 0,
+"e": "75/100 × 440 = 330.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "25% dari 100 adalah…",
+"o": [
+"25",
+"23",
+"27",
+"21",
+"29"
+],
+"a": 0,
+"e": "25/100 × 100 = 25.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "60% dari 200 adalah…",
+"o": [
+"120",
+"144",
+"156",
+"133",
+"132"
+],
+"a": 0,
+"e": "60/100 × 200 = 120.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "25% dari 680 adalah…",
+"o": [
+"170",
+"188",
+"153",
+"221",
+"204"
+],
+"a": 0,
+"e": "25/100 × 680 = 170.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "40% dari 200 adalah…",
+"o": [
+"80",
+"88",
+"104",
+"96",
+"72"
+],
+"a": 0,
+"e": "40/100 × 200 = 80.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "10% dari 240 adalah…",
+"o": [
+"24",
+"27",
+"20",
+"22",
+"30"
+],
+"a": 0,
+"e": "10/100 × 240 = 24.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "15% dari 500 adalah…",
+"o": [
+"75",
+"96",
+"82",
+"89",
+"83"
+],
+"a": 0,
+"e": "15/100 × 500 = 75.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "20% dari 360 adalah…",
+"o": [
+"72",
+"58",
+"79",
+"93",
+"65"
+],
+"a": 0,
+"e": "20/100 × 360 = 72.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "75% dari 120 adalah…",
+"o": [
+"90",
+"81",
+"72",
+"100",
+"108"
+],
+"a": 0,
+"e": "75/100 × 120 = 90.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "75% dari 180 adalah…",
+"o": [
+"135",
+"122",
+"149",
+"161",
+"174"
+],
+"a": 0,
+"e": "75/100 × 180 = 135.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "75% dari 640 adalah…",
+"o": [
+"480",
+"576",
+"384",
+"528",
+"432"
+],
+"a": 0,
+"e": "75/100 × 640 = 480.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "60% dari 420 adalah…",
+"o": [
+"252",
+"227",
+"277",
+"278",
+"202"
+],
+"a": 0,
+"e": "60/100 × 420 = 252.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "25% dari 400 adalah…",
+"o": [
+"100",
+"80",
+"110",
+"120",
+"111"
+],
+"a": 0,
+"e": "25/100 × 400 = 100.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "75% dari 420 adalah…",
+"o": [
+"315",
+"253",
+"346",
+"347",
+"408"
+],
+"a": 0,
+"e": "75/100 × 420 = 315.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "15% dari 460 adalah…",
+"o": [
+"69",
+"76",
+"81",
+"63",
+"75"
+],
+"a": 0,
+"e": "15/100 × 460 = 69.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "15% dari 660 adalah…",
+"o": [
+"99",
+"117",
+"108",
+"109",
+"126"
+],
+"a": 0,
+"e": "15/100 × 660 = 99.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "10% dari 600 adalah…",
+"o": [
+"60",
+"67",
+"66",
+"72",
+"54"
+],
+"a": 0,
+"e": "10/100 × 600 = 60.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "60% dari 500 adalah…",
+"o": [
+"300",
+"390",
+"360",
+"240",
+"270"
+],
+"a": 0,
+"e": "60/100 × 500 = 300.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "persen",
+"q": "20% dari 520 adalah…",
+"o": [
+"104",
+"114",
+"124",
+"94",
+"84"
+],
+"a": 0,
+"e": "20/100 × 520 = 104.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 42 × 5 − 5 × 21 adalah…",
+"o": [
+"105",
+"85",
+"125",
+"135",
+"95"
+],
+"a": 0,
+"e": "Kali lebih dulu: 210 − 105 = 105.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 44 × 13 − 5 × 22 adalah…",
+"o": [
+"462",
+"554",
+"600",
+"416",
+"508"
+],
+"a": 0,
+"e": "Kali lebih dulu: 572 − 110 = 462.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 31 × 15 − 9 × 12 adalah…",
+"o": [
+"357",
+"462",
+"393",
+"322",
+"427"
+],
+"a": 0,
+"e": "Kali lebih dulu: 465 − 108 = 357.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 44 × 3 − 12 × 57 adalah…",
+"o": [
+"-552",
+"-607",
+"-662",
+"-497",
+"-442"
+],
+"a": 0,
+"e": "Kali lebih dulu: 132 − 684 = -552.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 35 × 11 − 6 × 18 adalah…",
+"o": [
+"277",
+"358",
+"250",
+"223",
+"331"
+],
+"a": 0,
+"e": "Kali lebih dulu: 385 − 108 = 277.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 25 × 11 − 10 × 25 adalah…",
+"o": [
+"25",
+"31",
+"23",
+"21",
+"28"
+],
+"a": 0,
+"e": "Kali lebih dulu: 275 − 250 = 25.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 13 × 4 − 6 × 13 adalah…",
+"o": [
+"-26",
+"-28",
+"-30",
+"-23",
+"-20"
+],
+"a": 0,
+"e": "Kali lebih dulu: 52 − 78 = -26.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 31 × 15 − 7 × 25 adalah…",
+"o": [
+"290",
+"320",
+"319",
+"348",
+"232"
+],
+"a": 0,
+"e": "Kali lebih dulu: 465 − 175 = 290.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 31 × 9 − 7 × 14 adalah…",
+"o": [
+"181",
+"217",
+"145",
+"199",
+"200"
+],
+"a": 0,
+"e": "Kali lebih dulu: 279 − 98 = 181.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 14 × 17 − 6 × 54 adalah…",
+"o": [
+"-86",
+"-62",
+"-78",
+"-94",
+"-77"
+],
+"a": 0,
+"e": "Kali lebih dulu: 238 − 324 = -86.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 15 × 7 − 2 × 28 adalah…",
+"o": [
+"49",
+"41",
+"53",
+"57",
+"45"
+],
+"a": 0,
+"e": "Kali lebih dulu: 105 − 56 = 49.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 15 × 8 − 10 × 45 adalah…",
+"o": [
+"-330",
+"-396",
+"-297",
+"-231",
+"-296"
+],
+"a": 0,
+"e": "Kali lebih dulu: 120 − 450 = -330.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 24 × 8 − 10 × 21 adalah…",
+"o": [
+"-18",
+"-20",
+"-17",
+"-15",
+"-16"
+],
+"a": 0,
+"e": "Kali lebih dulu: 192 − 210 = -18.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 32 × 7 − 11 × 28 adalah…",
+"o": [
+"-84",
+"-92",
+"-68",
+"-75",
+"-76"
+],
+"a": 0,
+"e": "Kali lebih dulu: 224 − 308 = -84.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 39 × 7 − 8 × 25 adalah…",
+"o": [
+"73",
+"66",
+"87",
+"94",
+"59"
+],
+"a": 0,
+"e": "Kali lebih dulu: 273 − 200 = 73.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 41 × 10 − 4 × 57 adalah…",
+"o": [
+"182",
+"146",
+"201",
+"218",
+"164"
+],
+"a": 0,
+"e": "Kali lebih dulu: 410 − 228 = 182.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 39 × 17 − 9 × 54 adalah…",
+"o": [
+"177",
+"160",
+"195",
+"211",
+"143"
+],
+"a": 0,
+"e": "Kali lebih dulu: 663 − 486 = 177.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 24 × 17 − 7 × 15 adalah…",
+"o": [
+"303",
+"273",
+"363",
+"393",
+"334"
+],
+"a": 0,
+"e": "Kali lebih dulu: 408 − 105 = 303.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 46 × 8 − 5 × 19 adalah…",
+"o": [
+"273",
+"246",
+"219",
+"354",
+"327"
+],
+"a": 0,
+"e": "Kali lebih dulu: 368 − 95 = 273.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 21 × 18 − 3 × 37 adalah…",
+"o": [
+"267",
+"345",
+"215",
+"293",
+"241"
+],
+"a": 0,
+"e": "Kali lebih dulu: 378 − 111 = 267.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 12 × 17 − 6 × 49 adalah…",
+"o": [
+"-90",
+"-81",
+"-80",
+"-72",
+"-63"
+],
+"a": 0,
+"e": "Kali lebih dulu: 204 − 294 = -90.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 33 × 13 − 12 × 59 adalah…",
+"o": [
+"-279",
+"-333",
+"-198",
+"-251",
+"-252"
+],
+"a": 0,
+"e": "Kali lebih dulu: 429 − 708 = -279.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 40 × 18 − 3 × 9 adalah…",
+"o": [
+"693",
+"831",
+"900",
+"624",
+"762"
+],
+"a": 0,
+"e": "Kali lebih dulu: 720 − 27 = 693.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 18 × 3 − 9 × 52 adalah…",
+"o": [
+"-414",
+"-455",
+"-372",
+"-291",
+"-373"
+],
+"a": 0,
+"e": "Kali lebih dulu: 54 − 468 = -414.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 31 × 10 − 2 × 55 adalah…",
+"o": [
+"200",
+"240",
+"180",
+"260",
+"160"
+],
+"a": 0,
+"e": "Kali lebih dulu: 310 − 110 = 200.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 31 × 6 − 5 × 42 adalah…",
+"o": [
+"-24",
+"-22",
+"-20",
+"-21",
+"-28"
+],
+"a": 0,
+"e": "Kali lebih dulu: 186 − 210 = -24.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 46 × 8 − 10 × 41 adalah…",
+"o": [
+"-42",
+"-37",
+"-50",
+"-30",
+"-38"
+],
+"a": 0,
+"e": "Kali lebih dulu: 368 − 410 = -42.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 21 × 8 − 5 × 10 adalah…",
+"o": [
+"118",
+"107",
+"129",
+"130",
+"151"
+],
+"a": 0,
+"e": "Kali lebih dulu: 168 − 50 = 118.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 32 × 16 − 11 × 8 adalah…",
+"o": [
+"424",
+"382",
+"340",
+"466",
+"550"
+],
+"a": 0,
+"e": "Kali lebih dulu: 512 − 88 = 424.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Berhitung",
+"s": "operasi campuran",
+"q": "Hasil dari 34 × 15 − 12 × 16 adalah…",
+"o": [
+"318",
+"287",
+"411",
+"349",
+"256"
+],
+"a": 0,
+"e": "Kali lebih dulu: 510 − 192 = 318.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "15, 23, 31, 39, 47, …",
+"o": [
+"55",
+"50",
+"45",
+"70",
+"65"
+],
+"a": 0,
+"e": "Selisih tetap 8.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "3, 15, 27, 39, 51, …",
+"o": [
+"63",
+"75",
+"70",
+"51",
+"81"
+],
+"a": 0,
+"e": "Selisih tetap 12.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "14, 21, 28, 35, 42, …",
+"o": [
+"49",
+"53",
+"57",
+"45",
+"41"
+],
+"a": 0,
+"e": "Selisih tetap 7.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "13, 22, 31, 40, 49, …",
+"o": [
+"58",
+"63",
+"64",
+"73",
+"53"
+],
+"a": 0,
+"e": "Selisih tetap 9.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "38, 45, 52, 59, 66, …",
+"o": [
+"73",
+"66",
+"81",
+"87",
+"94"
+],
+"a": 0,
+"e": "Selisih tetap 7.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "20, 28, 36, 44, 52, …",
+"o": [
+"60",
+"48",
+"54",
+"66",
+"78"
+],
+"a": 0,
+"e": "Selisih tetap 8.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "13, 24, 35, 46, 57, …",
+"o": [
+"68",
+"80",
+"75",
+"56",
+"62"
+],
+"a": 0,
+"e": "Selisih tetap 11.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "30, 42, 54, 66, 78, …",
+"o": [
+"90",
+"72",
+"81",
+"108",
+"100"
+],
+"a": 0,
+"e": "Selisih tetap 12.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "13, 17, 21, 25, 29, …",
+"o": [
+"33",
+"36",
+"42",
+"27",
+"30"
+],
+"a": 0,
+"e": "Selisih tetap 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "21, 26, 31, 36, 41, …",
+"o": [
+"46",
+"42",
+"38",
+"54",
+"51"
+],
+"a": 0,
+"e": "Selisih tetap 5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "30, 37, 44, 51, 58, …",
+"o": [
+"65",
+"59",
+"71",
+"83",
+"53"
+],
+"a": 0,
+"e": "Selisih tetap 7.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "9, 14, 19, 24, 29, …",
+"o": [
+"34",
+"43",
+"40",
+"37",
+"38"
+],
+"a": 0,
+"e": "Selisih tetap 5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "19, 31, 43, 55, 67, …",
+"o": [
+"79",
+"87",
+"72",
+"86",
+"65"
+],
+"a": 0,
+"e": "Selisih tetap 12.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "32, 39, 46, 53, 60, …",
+"o": [
+"67",
+"55",
+"73",
+"74",
 "85"
 ],
 "a": 0,
-"e": "Kali lebih dulu: 182 − 104 = 78.",
+"e": "Selisih tetap 7.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 40 × 12 − 7 × 19 adalah…",
+"t": "Deret",
+"s": "aritmetika",
+"q": "30, 38, 46, 54, 62, …",
 "o": [
-"347",
-"449",
-"313",
-"415",
-"382"
+"70",
+"63",
+"84",
+"91",
+"56"
 ],
 "a": 0,
-"e": "Kali lebih dulu: 480 − 133 = 347.",
+"e": "Selisih tetap 8.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 14 × 7 − 8 × 56 adalah…",
+"t": "Deret",
+"s": "aritmetika",
+"q": "19, 27, 35, 43, 51, …",
 "o": [
-"-350",
-"-245",
-"-314",
-"-420",
-"-280"
+"59",
+"65",
+"64",
+"74",
+"49"
 ],
 "a": 0,
-"e": "Kali lebih dulu: 98 − 448 = -350.",
+"e": "Selisih tetap 8.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Berhitung",
-"s": "operasi campuran",
-"q": "Hasil dari 17 × 8 − 11 × 52 adalah…",
+"t": "Deret",
+"s": "aritmetika",
+"q": "9, 19, 29, 39, 49, …",
 "o": [
-"-436",
-"-350",
-"-522",
-"-392",
-"-479"
+"59",
+"74",
+"54",
+"49",
+"64"
 ],
 "a": 0,
-"e": "Kali lebih dulu: 136 − 572 = -436.",
+"e": "Selisih tetap 10.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "aritmetika",
+"q": "36, 44, 52, 60, 68, …",
+"o": [
+"76",
+"62",
+"84",
+"83",
+"69"
+],
+"a": 0,
+"e": "Selisih tetap 8.",
 "mix": 1
 },
 {
@@ -390,9 +1334,9 @@ window.EKSTRA=[
 "q": "30, 34, 38, 42, 46, …",
 "o": [
 "50",
+"55",
+"65",
 "40",
-"60",
-"45",
 "56"
 ],
 "a": 0,
@@ -403,141 +1347,141 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "aritmetika",
-"q": "7, 11, 15, 19, 23, …",
+"q": "8, 21, 34, 47, 60, …",
 "o": [
-"27",
-"25",
-"23",
-"31",
-"33"
+"73",
+"94",
+"80",
+"81",
+"87"
 ],
 "a": 0,
-"e": "Selisih tetap 4.",
+"e": "Selisih tetap 13.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "aritmetika",
-"q": "8, 15, 22, 29, 36, …",
+"q": "17, 27, 37, 47, 57, …",
 "o": [
-"43",
-"47",
-"51",
-"35",
-"55"
+"67",
+"74",
+"85",
+"61",
+"73"
 ],
 "a": 0,
-"e": "Selisih tetap 7.",
+"e": "Selisih tetap 10.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "aritmetika",
-"q": "13, 19, 25, 31, 37, …",
+"q": "30, 39, 48, 57, 66, …",
 "o": [
-"43",
-"39",
-"35",
-"51",
-"48"
+"75",
+"61",
+"83",
+"82",
+"89"
 ],
 "a": 0,
-"e": "Selisih tetap 6.",
+"e": "Selisih tetap 9.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "aritmetika",
-"q": "9, 13, 17, 21, 25, …",
+"q": "25, 33, 41, 49, 57, …",
 "o": [
-"29",
-"35",
-"31",
-"25",
-"33"
+"65",
+"59",
+"71",
+"83",
+"53"
 ],
 "a": 0,
-"e": "Selisih tetap 4.",
+"e": "Selisih tetap 8.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "aritmetika",
-"q": "4, 11, 18, 25, 32, …",
+"q": "24, 35, 46, 57, 68, …",
 "o": [
-"39",
-"33",
-"45",
-"43",
-"36"
+"79",
+"87",
+"65",
+"86",
+"72"
 ],
 "a": 0,
-"e": "Selisih tetap 7.",
+"e": "Selisih tetap 11.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "aritmetika",
-"q": "18, 25, 32, 39, 46, …",
+"q": "22, 30, 38, 46, 54, …",
 "o": [
-"53",
-"68",
-"63",
-"58",
-"48"
+"62",
+"69",
+"74",
+"50",
+"56"
 ],
 "a": 0,
-"e": "Selisih tetap 7.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "aritmetika",
-"q": "35, 40, 45, 50, 55, …",
-"o": [
-"60",
-"48",
-"78",
-"66",
-"67"
-],
-"a": 0,
-"e": "Selisih tetap 5.",
+"e": "Selisih tetap 8.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "selisih bertingkat",
-"q": "9, 14, 22, 33, 47, …",
+"q": "20, 23, 28, 35, 44, …",
+"o": [
+"55",
+"65",
+"60",
+"61",
+"45"
+],
+"a": 0,
+"e": "Selisih mulai 3 dan bertambah 2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "4, 8, 16, 28, 44, …",
 "o": [
 "64",
-"52",
-"82",
 "76",
-"70"
+"82",
+"71",
+"52"
 ],
 "a": 0,
-"e": "Selisih mulai 5 dan bertambah 3.",
+"e": "Selisih mulai 4 dan bertambah 4.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "selisih bertingkat",
-"q": "9, 13, 20, 30, 43, …",
+"q": "1, 5, 12, 22, 35, …",
 "o": [
-"59",
-"74",
-"65",
-"54",
-"64"
+"51",
+"46",
+"57",
+"56",
+"61"
 ],
 "a": 0,
 "e": "Selisih mulai 4 dan bertambah 3.",
@@ -547,13 +1491,29 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "selisih bertingkat",
-"q": "10, 15, 24, 37, 54, …",
+"q": "16, 23, 31, 40, 50, …",
 "o": [
-"75",
-"82",
-"83",
-"68",
-"89"
+"61",
+"67",
+"55",
+"79",
+"49"
+],
+"a": 0,
+"e": "Selisih mulai 7 dan bertambah 1.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "2, 7, 16, 29, 46, …",
+"o": [
+"67",
+"73",
+"55",
+"74",
+"85"
 ],
 "a": 0,
 "e": "Selisih mulai 5 dan bertambah 4.",
@@ -563,29 +1523,237 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "selisih bertingkat",
-"q": "17, 19, 23, 29, 37, …",
+"q": "11, 13, 16, 20, 25, …",
 "o": [
-"47",
-"39",
-"51",
-"55",
-"59"
+"31",
+"34",
+"40",
+"37",
+"35"
 ],
 "a": 0,
-"e": "Selisih mulai 2 dan bertambah 2.",
+"e": "Selisih mulai 2 dan bertambah 1.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "selisih bertingkat",
-"q": "9, 13, 19, 27, 37, …",
+"q": "9, 16, 24, 33, 43, …",
 "o": [
-"49",
-"61",
-"45",
+"54",
+"59",
+"64",
+"60",
+"49"
+],
+"a": 0,
+"e": "Selisih mulai 7 dan bertambah 1.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "7, 14, 24, 37, 53, …",
+"o": [
+"72",
+"93",
+"80",
+"79",
+"86"
+],
+"a": 0,
+"e": "Selisih mulai 7 dan bertambah 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "16, 19, 26, 37, 52, …",
+"o": [
+"71",
+"79",
+"64",
+"57",
+"85"
+],
+"a": 0,
+"e": "Selisih mulai 3 dan bertambah 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "15, 20, 29, 42, 59, …",
+"o": [
+"80",
+"64",
+"104",
+"88",
+"72"
+],
+"a": 0,
+"e": "Selisih mulai 5 dan bertambah 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "7, 10, 14, 19, 25, …",
+"o": [
+"32",
+"36",
 "41",
-"57"
+"29",
+"35"
+],
+"a": 0,
+"e": "Selisih mulai 3 dan bertambah 1.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "6, 8, 14, 24, 38, …",
+"o": [
+"56",
+"62",
+"51",
+"66",
+"61"
+],
+"a": 0,
+"e": "Selisih mulai 2 dan bertambah 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "19, 24, 33, 46, 63, …",
+"o": [
+"84",
+"68",
+"93",
+"92",
+"108"
+],
+"a": 0,
+"e": "Selisih mulai 5 dan bertambah 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "3, 7, 15, 27, 43, …",
+"o": [
+"63",
+"70",
+"81",
+"51",
+"69"
+],
+"a": 0,
+"e": "Selisih mulai 4 dan bertambah 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "4, 10, 18, 28, 40, …",
+"o": [
+"54",
+"44",
+"69",
+"59",
+"60"
+],
+"a": 0,
+"e": "Selisih mulai 6 dan bertambah 2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "12, 17, 24, 33, 44, …",
+"o": [
+"57",
+"63",
+"62",
+"67",
+"72"
+],
+"a": 0,
+"e": "Selisih mulai 5 dan bertambah 2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "5, 9, 16, 26, 39, …",
+"o": [
+"55",
+"45",
+"70",
+"60",
+"65"
+],
+"a": 0,
+"e": "Selisih mulai 4 dan bertambah 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "6, 12, 21, 33, 48, …",
+"o": [
+"66",
+"54",
+"72",
+"84",
+"73"
+],
+"a": 0,
+"e": "Selisih mulai 6 dan bertambah 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "5, 7, 13, 23, 37, …",
+"o": [
+"55",
+"61",
+"50",
+"65",
+"60"
+],
+"a": 0,
+"e": "Selisih mulai 2 dan bertambah 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "7, 11, 17, 25, 35, …",
+"o": [
+"47",
+"59",
+"52",
+"55",
+"43"
 ],
 "a": 0,
 "e": "Selisih mulai 4 dan bertambah 2.",
@@ -595,77 +1763,29 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "selisih bertingkat",
-"q": "7, 11, 18, 28, 41, …",
+"q": "20, 23, 27, 32, 38, …",
 "o": [
-"57",
-"72",
-"52",
-"47",
-"63"
-],
-"a": 0,
-"e": "Selisih mulai 4 dan bertambah 3.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selisih bertingkat",
-"q": "1, 7, 14, 22, 31, …",
-"o": [
+"45",
 "41",
 "49",
 "37",
-"46",
-"33"
+"57"
 ],
 "a": 0,
-"e": "Selisih mulai 6 dan bertambah 1.",
+"e": "Selisih mulai 3 dan bertambah 1.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "selisih bertingkat",
-"q": "18, 23, 32, 45, 62, …",
+"q": "12, 16, 24, 36, 52, …",
 "o": [
-"83",
-"99",
-"67",
-"107",
-"75"
-],
-"a": 0,
-"e": "Selisih mulai 5 dan bertambah 4.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selisih bertingkat",
-"q": "17, 19, 24, 32, 43, …",
-"o": [
-"57",
-"63",
-"67",
-"52",
-"47"
-],
-"a": 0,
-"e": "Selisih mulai 2 dan bertambah 3.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selisih bertingkat",
-"q": "5, 9, 17, 29, 45, …",
-"o": [
-"65",
-"83",
-"71",
 "72",
-"77"
+"79",
+"65",
+"80",
+"58"
 ],
 "a": 0,
 "e": "Selisih mulai 4 dan bertambah 4.",
@@ -674,17 +1794,65 @@ window.EKSTRA=[
 {
 "c": "TIU",
 "t": "Deret",
-"s": "perkalian",
-"q": "2, 6, 18, 54, 162, …",
+"s": "selisih bertingkat",
+"q": "14, 19, 27, 38, 52, …",
 "o": [
-"486",
-"582",
-"534",
-"438",
-"535"
+"69",
+"87",
+"81",
+"75",
+"57"
 ],
 "a": 0,
-"e": "Setiap suku dikali 3.",
+"e": "Selisih mulai 5 dan bertambah 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "14, 20, 28, 38, 50, …",
+"o": [
+"64",
+"52",
+"82",
+"71",
+"70"
+],
+"a": 0,
+"e": "Selisih mulai 6 dan bertambah 2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selisih bertingkat",
+"q": "3, 9, 18, 30, 45, …",
+"o": [
+"63",
+"81",
+"57",
+"51",
+"69"
+],
+"a": 0,
+"e": "Selisih mulai 6 dan bertambah 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "perkalian",
+"q": "6, 12, 24, 48, 96, …",
+"o": [
+"192",
+"211",
+"249",
+"173",
+"212"
+],
+"a": 0,
+"e": "Setiap suku dikali 2.",
 "mix": 1
 },
 {
@@ -694,10 +1862,10 @@ window.EKSTRA=[
 "q": "4, 8, 16, 32, 64, …",
 "o": [
 "128",
+"116",
+"141",
 "140",
-"152",
-"104",
-"141"
+"104"
 ],
 "a": 0,
 "e": "Setiap suku dikali 2.",
@@ -707,29 +1875,13 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "perkalian",
-"q": "9, 18, 36, 72, 144, …",
+"q": "6, 18, 54, 162, 486, …",
 "o": [
-"288",
-"372",
-"260",
-"316",
-"317"
-],
-"a": 0,
-"e": "Setiap suku dikali 2.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "perkalian",
-"q": "4, 12, 36, 108, 324, …",
-"o": [
-"972",
-"778",
-"1069",
-"1263",
-"1166"
+"1458",
+"1893",
+"1604",
+"1748",
+"1168"
 ],
 "a": 0,
 "e": "Setiap suku dikali 3.",
@@ -742,10 +1894,10 @@ window.EKSTRA=[
 "q": "7, 14, 28, 56, 112, …",
 "o": [
 "224",
-"247",
-"268",
 "202",
-"180"
+"247",
+"180",
+"246"
 ],
 "a": 0,
 "e": "Setiap suku dikali 2.",
@@ -755,12 +1907,44 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "perkalian",
+"q": "2, 4, 8, 16, 32, …",
+"o": [
+"64",
+"71",
+"52",
+"82",
+"76"
+],
+"a": 0,
+"e": "Setiap suku dikali 2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "perkalian",
+"q": "2, 6, 18, 54, 162, …",
+"o": [
+"486",
+"390",
+"630",
+"535",
+"582"
+],
+"a": 0,
+"e": "Setiap suku dikali 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "perkalian",
 "q": "5, 10, 20, 40, 80, …",
 "o": [
 "160",
-"128",
 "177",
 "192",
+"128",
 "144"
 ],
 "a": 0,
@@ -770,30 +1954,110 @@ window.EKSTRA=[
 {
 "c": "TIU",
 "t": "Deret",
-"s": "selang-seling",
-"q": "15, 68, 20, 65, 25, 62, …",
+"s": "perkalian",
+"q": "3, 6, 12, 24, 48, …",
 "o": [
-"30",
-"34",
-"36",
-"27",
-"39"
+"96",
+"87",
+"78",
+"105",
+"106"
 ],
 "a": 0,
-"e": "Dua deret: suku ganjil +5, suku genap −3.",
+"e": "Setiap suku dikali 2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "perkalian",
+"q": "5, 15, 45, 135, 405, …",
+"o": [
+"1215",
+"1578",
+"1337",
+"973",
+"1094"
+],
+"a": 0,
+"e": "Setiap suku dikali 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "perkalian",
+"q": "8, 16, 32, 64, 128, …",
+"o": [
+"256",
+"331",
+"206",
+"281",
+"306"
+],
+"a": 0,
+"e": "Setiap suku dikali 2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "perkalian",
+"q": "8, 24, 72, 216, 648, …",
+"o": [
+"1944",
+"2332",
+"1556",
+"2138",
+"2139"
+],
+"a": 0,
+"e": "Setiap suku dikali 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "perkalian",
+"q": "3, 9, 27, 81, 243, …",
+"o": [
+"729",
+"657",
+"802",
+"945",
+"873"
+],
+"a": 0,
+"e": "Setiap suku dikali 3.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Deret",
 "s": "selang-seling",
-"q": "16, 84, 20, 81, 24, 78, …",
+"q": "20, 46, 23, 42, 26, 38, …",
 "o": [
-"28",
-"26",
+"29",
 "32",
-"34",
-"31"
+"25",
+"33",
+"27"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +3, suku genap −4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "17, 65, 21, 62, 25, 59, …",
+"o": [
+"29",
+"32",
+"35",
+"25",
+"27"
 ],
 "a": 0,
 "e": "Dua deret: suku ganjil +4, suku genap −3.",
@@ -803,61 +2067,13 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "selang-seling",
-"q": "20, 79, 26, 76, 32, 73, …",
+"q": "20, 64, 24, 60, 28, 56, …",
 "o": [
+"32",
 "38",
-"35",
-"47",
-"42",
-"32"
-],
-"a": 0,
-"e": "Dua deret: suku ganjil +6, suku genap −3.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selang-seling",
-"q": "18, 50, 24, 47, 30, 44, …",
-"o": [
-"36",
-"40",
-"30",
-"39",
-"42"
-],
-"a": 0,
-"e": "Dua deret: suku ganjil +6, suku genap −3.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selang-seling",
-"q": "15, 46, 19, 44, 23, 42, …",
-"o": [
-"27",
-"23",
-"31",
+"41",
 "29",
-"30"
-],
-"a": 0,
-"e": "Dua deret: suku ganjil +4, suku genap −2.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selang-seling",
-"q": "13, 52, 17, 48, 21, 44, …",
-"o": [
-"25",
-"31",
-"21",
-"28",
-"23"
+"26"
 ],
 "a": 0,
 "e": "Dua deret: suku ganjil +4, suku genap −4.",
@@ -867,45 +2083,61 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "selang-seling",
-"q": "4, 84, 9, 78, 14, 72, …",
-"o": [
-"19",
-"17",
-"20",
-"21",
-"18"
-],
-"a": 0,
-"e": "Dua deret: suku ganjil +5, suku genap −6.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selang-seling",
-"q": "13, 54, 15, 52, 17, 50, …",
-"o": [
-"19",
-"20",
-"17",
-"18",
-"21"
-],
-"a": 0,
-"e": "Dua deret: suku ganjil +2, suku genap −2.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "selang-seling",
-"q": "10, 87, 14, 85, 18, 83, …",
+"q": "10, 73, 14, 68, 18, 63, …",
 "o": [
 "22",
 "20",
-"25",
-"24",
-"28"
+"18",
+"28",
+"24"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +4, suku genap −5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "13, 86, 19, 82, 25, 78, …",
+"o": [
+"31",
+"28",
+"34",
+"40",
+"35"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +6, suku genap −4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "8, 73, 12, 67, 16, 61, …",
+"o": [
+"20",
+"26",
+"22",
+"16",
+"24"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +4, suku genap −6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "14, 76, 18, 74, 22, 72, …",
+"o": [
+"26",
+"28",
+"29",
+"22",
+"32"
 ],
 "a": 0,
 "e": "Dua deret: suku ganjil +4, suku genap −2.",
@@ -915,16 +2147,352 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "selang-seling",
-"q": "12, 84, 18, 78, 24, 72, …",
+"q": "19, 82, 24, 79, 29, 76, …",
+"o": [
+"34",
+"31",
+"40",
+"28",
+"43"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +5, suku genap −3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "5, 80, 10, 78, 15, 76, …",
+"o": [
+"20",
+"26",
+"23",
+"24",
+"16"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +5, suku genap −2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "5, 51, 10, 49, 15, 47, …",
+"o": [
+"20",
+"18",
+"16",
+"22",
+"23"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +5, suku genap −2.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "8, 53, 14, 50, 20, 47, …",
+"o": [
+"26",
+"29",
+"22",
+"30",
+"24"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +6, suku genap −3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "12, 70, 18, 67, 24, 64, …",
 "o": [
 "30",
 "27",
-"34",
-"24",
-"39"
+"33",
+"39",
+"36"
 ],
 "a": 0,
-"e": "Dua deret: suku ganjil +6, suku genap −6.",
+"e": "Dua deret: suku ganjil +6, suku genap −3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "8, 50, 10, 44, 12, 38, …",
+"o": [
+"14",
+"15",
+"17",
+"12",
+"13"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +2, suku genap −6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "2, 55, 4, 52, 6, 49, …",
+"o": [
+"8",
+"7",
+"6",
+"9",
+"10"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +2, suku genap −3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "15, 75, 20, 69, 25, 63, …",
+"o": [
+"30",
+"34",
+"24",
+"27",
+"36"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +5, suku genap −6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "16, 87, 18, 84, 20, 81, …",
+"o": [
+"22",
+"24",
+"28",
+"20",
+"26"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +2, suku genap −3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "8, 52, 12, 47, 16, 42, …",
+"o": [
+"20",
+"16",
+"18",
+"26",
+"23"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +4, suku genap −5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "16, 57, 19, 52, 22, 47, …",
+"o": [
+"25",
+"29",
+"27",
+"21",
+"28"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +3, suku genap −5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "19, 43, 23, 39, 27, 35, …",
+"o": [
+"31",
+"40",
+"35",
+"25",
+"37"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +4, suku genap −4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "13, 45, 19, 42, 25, 39, …",
+"o": [
+"31",
+"34",
+"35",
+"40",
+"25"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +6, suku genap −3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "3, 81, 9, 77, 15, 73, …",
+"o": [
+"21",
+"19",
+"17",
+"24",
+"23"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +6, suku genap −4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "10, 70, 16, 65, 22, 60, …",
+"o": [
+"28",
+"26",
+"32",
+"30",
+"34"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +6, suku genap −5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "3, 50, 7, 44, 11, 38, …",
+"o": [
+"15",
+"17",
+"14",
+"16",
+"13"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +4, suku genap −6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "12, 60, 15, 54, 18, 48, …",
+"o": [
+"21",
+"25",
+"23",
+"24",
+"27"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +3, suku genap −6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "selang-seling",
+"q": "17, 44, 20, 41, 23, 38, …",
+"o": [
+"26",
+"24",
+"22",
+"29",
+"30"
+],
+"a": 0,
+"e": "Dua deret: suku ganjil +3, suku genap −3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "1, 11, 12, 23, 35, 58, …",
+"o": [
+"93",
+"120",
+"75",
+"111",
+"103"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "4, 4, 8, 12, 20, 32, …",
+"o": [
+"52",
+"67",
+"62",
+"42",
+"57"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "4, 7, 11, 18, 29, 47, …",
+"o": [
+"76",
+"97",
+"90",
+"69",
+"84"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "4, 6, 10, 16, 26, 42, …",
+"o": [
+"68",
+"80",
+"74",
+"75",
+"86"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
 "mix": 1
 },
 {
@@ -934,10 +2502,122 @@ window.EKSTRA=[
 "q": "2, 4, 6, 10, 16, 26, …",
 "o": [
 "42",
-"38",
-"54",
 "46",
-"34"
+"54",
+"38",
+"47"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "6, 6, 12, 18, 30, 48, …",
+"o": [
+"78",
+"85",
+"86",
+"71",
+"64"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "8, 11, 19, 30, 49, 79, …",
+"o": [
+"128",
+"141",
+"140",
+"164",
+"104"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "2, 5, 7, 12, 19, 31, …",
+"o": [
+"50",
+"65",
+"60",
+"55",
+"45"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "2, 9, 11, 20, 31, 51, …",
+"o": [
+"82",
+"90",
+"91",
+"106",
+"66"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "1, 6, 7, 13, 20, 33, …",
+"o": [
+"53",
+"58",
+"43",
+"68",
+"48"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "5, 6, 11, 17, 28, 45, …",
+"o": [
+"73",
+"87",
+"81",
+"80",
+"59"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "5, 4, 9, 13, 22, 35, …",
+"o": [
+"57",
+"67",
+"52",
+"63",
+"62"
 ],
 "a": 0,
 "e": "Jumlahkan dua suku sebelumnya.",
@@ -951,57 +2631,9 @@ window.EKSTRA=[
 "o": [
 "34",
 "40",
-"43",
-"28",
-"38"
-],
-"a": 0,
-"e": "Jumlahkan dua suku sebelumnya.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "fibonacci",
-"q": "1, 5, 6, 11, 17, 28, …",
-"o": [
-"45",
-"57",
-"37",
-"49",
-"41"
-],
-"a": 0,
-"e": "Jumlahkan dua suku sebelumnya.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "fibonacci",
-"q": "6, 8, 14, 22, 36, 58, …",
-"o": [
-"94",
-"121",
-"85",
-"104",
-"112"
-],
-"a": 0,
-"e": "Jumlahkan dua suku sebelumnya.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Deret",
-"s": "fibonacci",
-"q": "3, 2, 5, 7, 12, 19, …",
-"o": [
 "31",
-"28",
-"40",
 "37",
-"34"
+"28"
 ],
 "a": 0,
 "e": "Jumlahkan dua suku sebelumnya.",
@@ -1011,13 +2643,29 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Deret",
 "s": "fibonacci",
-"q": "8, 5, 13, 18, 31, 49, …",
+"q": "5, 9, 14, 23, 37, 60, …",
 "o": [
-"80",
-"89",
+"97",
+"107",
+"106",
 "88",
-"96",
-"64"
+"124"
+],
+"a": 0,
+"e": "Jumlahkan dua suku sebelumnya.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Deret",
+"s": "fibonacci",
+"q": "5, 3, 8, 11, 19, 30, …",
+"o": [
+"49",
+"53",
+"45",
+"41",
+"57"
 ],
 "a": 0,
 "e": "Jumlahkan dua suku sebelumnya.",
@@ -1027,112 +2675,32 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Soal cerita",
 "s": "kecepatan",
-"q": "Mobil menempuh 450 km dalam 6 jam. Kecepatan rata-ratanya…",
-"o": [
-"75 km/jam",
-"68 km/jam",
-"89 km/jam",
-"82 km/jam",
-"96 km/jam"
-],
-"a": 0,
-"e": "450 ÷ 6 = 75.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "kecepatan",
-"q": "Mobil menempuh 255 km dalam 3 jam. Kecepatan rata-ratanya…",
-"o": [
-"85 km/jam",
-"101 km/jam",
-"77 km/jam",
-"69 km/jam",
-"93 km/jam"
-],
-"a": 0,
-"e": "255 ÷ 3 = 85.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "kecepatan",
-"q": "Mobil menempuh 170 km dalam 2 jam. Kecepatan rata-ratanya…",
-"o": [
-"85 km/jam",
-"69 km/jam",
-"94 km/jam",
-"101 km/jam",
-"93 km/jam"
-],
-"a": 0,
-"e": "170 ÷ 2 = 85.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "kecepatan",
-"q": "Mobil menempuh 340 km dalam 4 jam. Kecepatan rata-ratanya…",
-"o": [
-"85 km/jam",
-"69 km/jam",
-"101 km/jam",
-"94 km/jam",
-"77 km/jam"
-],
-"a": 0,
-"e": "340 ÷ 4 = 85.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "kecepatan",
-"q": "Mobil menempuh 110 km dalam 2 jam. Kecepatan rata-ratanya…",
-"o": [
-"55 km/jam",
-"60 km/jam",
-"50 km/jam",
-"65 km/jam",
-"45 km/jam"
-],
-"a": 0,
-"e": "110 ÷ 2 = 55.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "kecepatan",
-"q": "Mobil menempuh 300 km dalam 4 jam. Kecepatan rata-ratanya…",
-"o": [
-"75 km/jam",
-"61 km/jam",
-"83 km/jam",
-"96 km/jam",
-"82 km/jam"
-],
-"a": 0,
-"e": "300 ÷ 4 = 75.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "kecepatan",
-"q": "Mobil menempuh 360 km dalam 4 jam. Kecepatan rata-ratanya…",
+"q": "Mobil menempuh 540 km dalam 6 jam. Kecepatan rata-ratanya…",
 "o": [
 "90 km/jam",
-"108 km/jam",
-"81 km/jam",
 "99 km/jam",
-"72 km/jam"
+"108 km/jam",
+"100 km/jam",
+"117 km/jam"
 ],
 "a": 0,
-"e": "360 ÷ 4 = 90.",
+"e": "540 ÷ 6 = 90.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 375 km dalam 5 jam. Kecepatan rata-ratanya…",
+"o": [
+"75 km/jam",
+"82 km/jam",
+"89 km/jam",
+"96 km/jam",
+"83 km/jam"
+],
+"a": 0,
+"e": "375 ÷ 5 = 75.",
 "mix": 1
 },
 {
@@ -1143,9 +2711,9 @@ window.EKSTRA=[
 "o": [
 "40 km/jam",
 "45 km/jam",
-"32 km/jam",
+"44 km/jam",
 "52 km/jam",
-"36 km/jam"
+"32 km/jam"
 ],
 "a": 0,
 "e": "240 ÷ 6 = 40.",
@@ -1154,129 +2722,881 @@ window.EKSTRA=[
 {
 "c": "TIU",
 "t": "Soal cerita",
-"s": "pekerja",
-"q": "6 pekerja menyelesaikan proyek dalam 12 hari. Jika menjadi 12 pekerja, waktu yang diperlukan…",
+"s": "kecepatan",
+"q": "Mobil menempuh 270 km dalam 3 jam. Kecepatan rata-ratanya…",
 "o": [
-"6 hari",
-"8 hari",
-"4 hari",
-"9 hari",
-"7 hari"
+"90 km/jam",
+"117 km/jam",
+"100 km/jam",
+"99 km/jam",
+"108 km/jam"
 ],
 "a": 0,
-"e": "Berbalik nilai: 6 × 12 ÷ 12 = 6.",
+"e": "270 ÷ 3 = 90.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 160 km dalam 2 jam. Kecepatan rata-ratanya…",
+"o": [
+"80 km/jam",
+"88 km/jam",
+"89 km/jam",
+"72 km/jam",
+"104 km/jam"
+],
+"a": 0,
+"e": "160 ÷ 2 = 80.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 325 km dalam 5 jam. Kecepatan rata-ratanya…",
+"o": [
+"65 km/jam",
+"83 km/jam",
+"72 km/jam",
+"53 km/jam",
+"71 km/jam"
+],
+"a": 0,
+"e": "325 ÷ 5 = 65.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 255 km dalam 3 jam. Kecepatan rata-ratanya…",
+"o": [
+"85 km/jam",
+"101 km/jam",
+"93 km/jam",
+"77 km/jam",
+"94 km/jam"
+],
+"a": 0,
+"e": "255 ÷ 3 = 85.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 280 km dalam 4 jam. Kecepatan rata-ratanya…",
+"o": [
+"70 km/jam",
+"63 km/jam",
+"56 km/jam",
+"91 km/jam",
+"84 km/jam"
+],
+"a": 0,
+"e": "280 ÷ 4 = 70.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 350 km dalam 5 jam. Kecepatan rata-ratanya…",
+"o": [
+"70 km/jam",
+"63 km/jam",
+"56 km/jam",
+"77 km/jam",
+"84 km/jam"
+],
+"a": 0,
+"e": "350 ÷ 5 = 70.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 225 km dalam 3 jam. Kecepatan rata-ratanya…",
+"o": [
+"75 km/jam",
+"68 km/jam",
+"82 km/jam",
+"83 km/jam",
+"96 km/jam"
+],
+"a": 0,
+"e": "225 ÷ 3 = 75.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 300 km dalam 6 jam. Kecepatan rata-ratanya…",
+"o": [
+"50 km/jam",
+"45 km/jam",
+"65 km/jam",
+"55 km/jam",
+"60 km/jam"
+],
+"a": 0,
+"e": "300 ÷ 6 = 50.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 150 km dalam 2 jam. Kecepatan rata-ratanya…",
+"o": [
+"75 km/jam",
+"89 km/jam",
+"61 km/jam",
+"96 km/jam",
+"83 km/jam"
+],
+"a": 0,
+"e": "150 ÷ 2 = 75.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 360 km dalam 6 jam. Kecepatan rata-ratanya…",
+"o": [
+"60 km/jam",
+"67 km/jam",
+"48 km/jam",
+"78 km/jam",
+"72 km/jam"
+],
+"a": 0,
+"e": "360 ÷ 6 = 60.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 300 km dalam 4 jam. Kecepatan rata-ratanya…",
+"o": [
+"75 km/jam",
+"82 km/jam",
+"89 km/jam",
+"83 km/jam",
+"61 km/jam"
+],
+"a": 0,
+"e": "300 ÷ 4 = 75.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 210 km dalam 3 jam. Kecepatan rata-ratanya…",
+"o": [
+"70 km/jam",
+"56 km/jam",
+"63 km/jam",
+"84 km/jam",
+"91 km/jam"
+],
+"a": 0,
+"e": "210 ÷ 3 = 70.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 425 km dalam 5 jam. Kecepatan rata-ratanya…",
+"o": [
+"85 km/jam",
+"69 km/jam",
+"77 km/jam",
+"94 km/jam",
+"109 km/jam"
+],
+"a": 0,
+"e": "425 ÷ 5 = 85.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 240 km dalam 4 jam. Kecepatan rata-ratanya…",
+"o": [
+"60 km/jam",
+"66 km/jam",
+"78 km/jam",
+"54 km/jam",
+"67 km/jam"
+],
+"a": 0,
+"e": "240 ÷ 4 = 60.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 240 km dalam 3 jam. Kecepatan rata-ratanya…",
+"o": [
+"80 km/jam",
+"104 km/jam",
+"96 km/jam",
+"89 km/jam",
+"64 km/jam"
+],
+"a": 0,
+"e": "240 ÷ 3 = 80.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 450 km dalam 5 jam. Kecepatan rata-ratanya…",
+"o": [
+"90 km/jam",
+"100 km/jam",
+"99 km/jam",
+"108 km/jam",
+"81 km/jam"
+],
+"a": 0,
+"e": "450 ÷ 5 = 90.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "kecepatan",
+"q": "Mobil menempuh 220 km dalam 4 jam. Kecepatan rata-ratanya…",
+"o": [
+"55 km/jam",
+"61 km/jam",
+"70 km/jam",
+"65 km/jam",
+"50 km/jam"
+],
+"a": 0,
+"e": "220 ÷ 4 = 55.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Soal cerita",
 "s": "pekerja",
-"q": "5 pekerja menyelesaikan proyek dalam 12 hari. Jika menjadi 10 pekerja, waktu yang diperlukan…",
-"o": [
-"6 hari",
-"7 hari",
-"5 hari",
-"8 hari",
-"9 hari"
-],
-"a": 0,
-"e": "Berbalik nilai: 5 × 12 ÷ 10 = 6.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "pekerja",
-"q": "11 pekerja menyelesaikan proyek dalam 18 hari. Jika menjadi 33 pekerja, waktu yang diperlukan…",
-"o": [
-"6 hari",
-"7 hari",
-"9 hari",
-"5 hari",
-"8 hari"
-],
-"a": 0,
-"e": "Berbalik nilai: 11 × 18 ÷ 33 = 6.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "pekerja",
-"q": "4 pekerja menyelesaikan proyek dalam 9 hari. Jika menjadi 12 pekerja, waktu yang diperlukan…",
+"q": "12 pekerja menyelesaikan proyek dalam 6 hari. Jika menjadi 24 pekerja, waktu yang diperlukan…",
 "o": [
 "3 hari",
 "6 hari",
+"2 hari",
 "4 hari",
+"5 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 12 × 6 ÷ 24 = 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "8 pekerja menyelesaikan proyek dalam 20 hari. Jika menjadi 32 pekerja, waktu yang diperlukan…",
+"o": [
+"5 hari",
+"8 hari",
+"4 hari",
+"6 hari",
+"3 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 8 × 20 ÷ 32 = 5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "11 pekerja menyelesaikan proyek dalam 12 hari. Jika menjadi 44 pekerja, waktu yang diperlukan…",
+"o": [
+"3 hari",
+"4 hari",
+"6 hari",
 "2 hari",
 "1 hari"
 ],
 "a": 0,
-"e": "Berbalik nilai: 4 × 9 ÷ 12 = 3.",
+"e": "Berbalik nilai: 11 × 12 ÷ 44 = 3.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Soal cerita",
 "s": "pekerja",
-"q": "7 pekerja menyelesaikan proyek dalam 9 hari. Jika menjadi 21 pekerja, waktu yang diperlukan…",
+"q": "11 pekerja menyelesaikan proyek dalam 10 hari. Jika menjadi 22 pekerja, waktu yang diperlukan…",
 "o": [
+"5 hari",
+"7 hari",
 "3 hari",
+"4 hari",
+"6 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 11 × 10 ÷ 22 = 5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "10 pekerja menyelesaikan proyek dalam 24 hari. Jika menjadi 40 pekerja, waktu yang diperlukan…",
+"o": [
+"6 hari",
+"9 hari",
+"5 hari",
+"8 hari",
+"7 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 10 × 24 ÷ 40 = 6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "4 pekerja menyelesaikan proyek dalam 16 hari. Jika menjadi 8 pekerja, waktu yang diperlukan…",
+"o": [
+"8 hari",
+"9 hari",
+"6 hari",
+"11 hari",
+"10 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 4 × 16 ÷ 8 = 8.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "10 pekerja menyelesaikan proyek dalam 21 hari. Jika menjadi 30 pekerja, waktu yang diperlukan…",
+"o": [
+"7 hari",
+"6 hari",
+"8 hari",
+"10 hari",
+"9 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 10 × 21 ÷ 30 = 7.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "4 pekerja menyelesaikan proyek dalam 8 hari. Jika menjadi 8 pekerja, waktu yang diperlukan…",
+"o": [
+"4 hari",
+"6 hari",
+"7 hari",
 "2 hari",
-"1 hari",
+"3 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 4 × 8 ÷ 8 = 4.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "4 pekerja menyelesaikan proyek dalam 14 hari. Jika menjadi 8 pekerja, waktu yang diperlukan…",
+"o": [
+"7 hari",
+"5 hari",
+"8 hari",
+"6 hari",
+"9 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 4 × 14 ÷ 8 = 7.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "7 pekerja menyelesaikan proyek dalam 18 hari. Jika menjadi 14 pekerja, waktu yang diperlukan…",
+"o": [
+"9 hari",
+"12 hari",
+"7 hari",
+"8 hari",
+"11 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 7 × 18 ÷ 14 = 9.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "7 pekerja menyelesaikan proyek dalam 27 hari. Jika menjadi 21 pekerja, waktu yang diperlukan…",
+"o": [
+"9 hari",
+"12 hari",
+"11 hari",
+"10 hari",
+"8 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 7 × 27 ÷ 21 = 9.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "10 pekerja menyelesaikan proyek dalam 12 hari. Jika menjadi 20 pekerja, waktu yang diperlukan…",
+"o": [
+"6 hari",
+"9 hari",
+"8 hari",
 "5 hari",
 "4 hari"
 ],
 "a": 0,
-"e": "Berbalik nilai: 7 × 9 ÷ 21 = 3.",
+"e": "Berbalik nilai: 10 × 12 ÷ 20 = 6.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Soal cerita",
 "s": "pekerja",
-"q": "5 pekerja menyelesaikan proyek dalam 6 hari. Jika menjadi 10 pekerja, waktu yang diperlukan…",
+"q": "11 pekerja menyelesaikan proyek dalam 24 hari. Jika menjadi 44 pekerja, waktu yang diperlukan…",
 "o": [
-"3 hari",
-"1 hari",
-"2 hari",
 "6 hari",
-"4 hari"
+"4 hari",
+"8 hari",
+"5 hari",
+"9 hari"
 ],
 "a": 0,
-"e": "Berbalik nilai: 5 × 6 ÷ 10 = 3.",
+"e": "Berbalik nilai: 11 × 24 ÷ 44 = 6.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Soal cerita",
 "s": "pekerja",
-"q": "12 pekerja menyelesaikan proyek dalam 18 hari. Jika menjadi 36 pekerja, waktu yang diperlukan…",
+"q": "4 pekerja menyelesaikan proyek dalam 24 hari. Jika menjadi 16 pekerja, waktu yang diperlukan…",
 "o": [
 "6 hari",
 "8 hari",
-"9 hari",
-"7 hari",
-"5 hari"
+"4 hari",
+"5 hari",
+"9 hari"
 ],
 "a": 0,
-"e": "Berbalik nilai: 12 × 18 ÷ 36 = 6.",
+"e": "Berbalik nilai: 4 × 24 ÷ 16 = 6.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Soal cerita",
 "s": "pekerja",
-"q": "11 pekerja menyelesaikan proyek dalam 6 hari. Jika menjadi 22 pekerja, waktu yang diperlukan…",
+"q": "5 pekerja menyelesaikan proyek dalam 18 hari. Jika menjadi 15 pekerja, waktu yang diperlukan…",
+"o": [
+"6 hari",
+"4 hari",
+"7 hari",
+"9 hari",
+"8 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 5 × 18 ÷ 15 = 6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "8 pekerja menyelesaikan proyek dalam 12 hari. Jika menjadi 32 pekerja, waktu yang diperlukan…",
 "o": [
 "3 hari",
 "4 hari",
-"1 hari",
 "6 hari",
+"5 hari",
+"1 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 8 × 12 ÷ 32 = 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "4 pekerja menyelesaikan proyek dalam 18 hari. Jika menjadi 8 pekerja, waktu yang diperlukan…",
+"o": [
+"9 hari",
+"7 hari",
+"8 hari",
+"11 hari",
+"12 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 4 × 18 ÷ 8 = 9.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "10 pekerja menyelesaikan proyek dalam 20 hari. Jika menjadi 40 pekerja, waktu yang diperlukan…",
+"o": [
+"5 hari",
+"8 hari",
+"6 hari",
+"7 hari",
+"3 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 10 × 20 ÷ 40 = 5.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "12 pekerja menyelesaikan proyek dalam 12 hari. Jika menjadi 24 pekerja, waktu yang diperlukan…",
+"o": [
+"6 hari",
+"7 hari",
+"8 hari",
+"4 hari",
 "5 hari"
 ],
 "a": 0,
-"e": "Berbalik nilai: 11 × 6 ÷ 22 = 3.",
+"e": "Berbalik nilai: 12 × 12 ÷ 24 = 6.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "pekerja",
+"q": "10 pekerja menyelesaikan proyek dalam 12 hari. Jika menjadi 40 pekerja, waktu yang diperlukan…",
+"o": [
+"3 hari",
+"5 hari",
+"2 hari",
+"4 hari",
+"6 hari"
+],
+"a": 0,
+"e": "Berbalik nilai: 10 × 12 ÷ 40 = 3.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 220 ribu rupiah didiskon 30%. Harga bayar…",
+"o": [
+"154 ribu",
+"170 ribu",
+"184 ribu",
+"124 ribu",
+"169 ribu"
+],
+"a": 0,
+"e": "220 × 70% = 154.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 760 ribu rupiah didiskon 20%. Harga bayar…",
+"o": [
+"608 ribu",
+"668 ribu",
+"669 ribu",
+"548 ribu",
+"488 ribu"
+],
+"a": 0,
+"e": "760 × 80% = 608.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 540 ribu rupiah didiskon 30%. Harga bayar…",
+"o": [
+"378 ribu",
+"304 ribu",
+"489 ribu",
+"452 ribu",
+"416 ribu"
+],
+"a": 0,
+"e": "540 × 70% = 378.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 120 ribu rupiah didiskon 40%. Harga bayar…",
+"o": [
+"72 ribu",
+"93 ribu",
+"80 ribu",
+"86 ribu",
+"65 ribu"
+],
+"a": 0,
+"e": "120 × 60% = 72.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 340 ribu rupiah didiskon 20%. Harga bayar…",
+"o": [
+"272 ribu",
+"299 ribu",
+"300 ribu",
+"353 ribu",
+"326 ribu"
+],
+"a": 0,
+"e": "340 × 80% = 272.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 240 ribu rupiah didiskon 20%. Harga bayar…",
+"o": [
+"192 ribu",
+"212 ribu",
+"211 ribu",
+"154 ribu",
+"173 ribu"
+],
+"a": 0,
+"e": "240 × 80% = 192.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 280 ribu rupiah didiskon 25%. Harga bayar…",
+"o": [
+"210 ribu",
+"232 ribu",
+"252 ribu",
+"168 ribu",
+"273 ribu"
+],
+"a": 0,
+"e": "280 × 75% = 210.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 200 ribu rupiah didiskon 40%. Harga bayar…",
+"o": [
+"120 ribu",
+"156 ribu",
+"108 ribu",
+"96 ribu",
+"144 ribu"
+],
+"a": 0,
+"e": "200 × 60% = 120.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 340 ribu rupiah didiskon 30%. Harga bayar…",
+"o": [
+"238 ribu",
+"307 ribu",
+"262 ribu",
+"284 ribu",
+"215 ribu"
+],
+"a": 0,
+"e": "340 × 70% = 238.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 380 ribu rupiah didiskon 40%. Harga bayar…",
+"o": [
+"228 ribu",
+"251 ribu",
+"272 ribu",
+"250 ribu",
+"294 ribu"
+],
+"a": 0,
+"e": "380 × 60% = 228.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 240 ribu rupiah didiskon 10%. Harga bayar…",
+"o": [
+"216 ribu",
+"238 ribu",
+"279 ribu",
+"258 ribu",
+"237 ribu"
+],
+"a": 0,
+"e": "240 × 90% = 216.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 380 ribu rupiah didiskon 10%. Harga bayar…",
+"o": [
+"342 ribu",
+"377 ribu",
+"274 ribu",
+"376 ribu",
+"444 ribu"
+],
+"a": 0,
+"e": "380 × 90% = 342.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 300 ribu rupiah didiskon 30%. Harga bayar…",
+"o": [
+"210 ribu",
+"231 ribu",
+"273 ribu",
+"189 ribu",
+"252 ribu"
+],
+"a": 0,
+"e": "300 × 70% = 210.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 320 ribu rupiah didiskon 10%. Harga bayar…",
+"o": [
+"288 ribu",
+"260 ribu",
+"372 ribu",
+"316 ribu",
+"344 ribu"
+],
+"a": 0,
+"e": "320 × 90% = 288.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 500 ribu rupiah didiskon 10%. Harga bayar…",
+"o": [
+"450 ribu",
+"496 ribu",
+"495 ribu",
+"360 ribu",
+"585 ribu"
+],
+"a": 0,
+"e": "500 × 90% = 450.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 340 ribu rupiah didiskon 25%. Harga bayar…",
+"o": [
+"255 ribu",
+"205 ribu",
+"281 ribu",
+"330 ribu",
+"230 ribu"
+],
+"a": 0,
+"e": "340 × 75% = 255.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 180 ribu rupiah didiskon 25%. Harga bayar…",
+"o": [
+"135 ribu",
+"174 ribu",
+"148 ribu",
+"149 ribu",
+"161 ribu"
+],
+"a": 0,
+"e": "180 × 75% = 135.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "diskon",
+"q": "Harga 580 ribu rupiah didiskon 20%. Harga bayar…",
+"o": [
+"464 ribu",
+"511 ribu",
+"418 ribu",
+"556 ribu",
+"602 ribu"
+],
+"a": 0,
+"e": "580 × 80% = 464.",
 "mix": 1
 },
 {
@@ -1286,10 +3606,10 @@ window.EKSTRA=[
 "q": "Harga 200 ribu rupiah didiskon 10%. Harga bayar…",
 "o": [
 "180 ribu",
-"234 ribu",
+"216 ribu",
+"198 ribu",
 "162 ribu",
-"144 ribu",
-"216 ribu"
+"199 ribu"
 ],
 "a": 0,
 "e": "200 × 90% = 180.",
@@ -1299,112 +3619,16 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Soal cerita",
 "s": "diskon",
-"q": "Harga 780 ribu rupiah didiskon 40%. Harga bayar…",
+"q": "Harga 160 ribu rupiah didiskon 25%. Harga bayar…",
 "o": [
-"468 ribu",
-"606 ribu",
-"515 ribu",
-"422 ribu",
-"514 ribu"
+"120 ribu",
+"156 ribu",
+"108 ribu",
+"144 ribu",
+"133 ribu"
 ],
 "a": 0,
-"e": "780 × 60% = 468.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "diskon",
-"q": "Harga 660 ribu rupiah didiskon 30%. Harga bayar…",
-"o": [
-"462 ribu",
-"370 ribu",
-"509 ribu",
-"508 ribu",
-"554 ribu"
-],
-"a": 0,
-"e": "660 × 70% = 462.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "diskon",
-"q": "Harga 560 ribu rupiah didiskon 25%. Harga bayar…",
-"o": [
-"420 ribu",
-"378 ribu",
-"462 ribu",
-"546 ribu",
-"336 ribu"
-],
-"a": 0,
-"e": "560 × 75% = 420.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "diskon",
-"q": "Harga 540 ribu rupiah didiskon 40%. Harga bayar…",
-"o": [
-"324 ribu",
-"357 ribu",
-"260 ribu",
-"356 ribu",
-"292 ribu"
-],
-"a": 0,
-"e": "540 × 60% = 324.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "diskon",
-"q": "Harga 500 ribu rupiah didiskon 25%. Harga bayar…",
-"o": [
-"375 ribu",
-"413 ribu",
-"449 ribu",
-"301 ribu",
-"338 ribu"
-],
-"a": 0,
-"e": "500 × 75% = 375.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "diskon",
-"q": "Harga 300 ribu rupiah didiskon 20%. Harga bayar…",
-"o": [
-"240 ribu",
-"288 ribu",
-"264 ribu",
-"265 ribu",
-"192 ribu"
-],
-"a": 0,
-"e": "300 × 80% = 240.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "diskon",
-"q": "Harga 220 ribu rupiah didiskon 25%. Harga bayar…",
-"o": [
-"165 ribu",
-"133 ribu",
-"197 ribu",
-"182 ribu",
-"149 ribu"
-],
-"a": 0,
-"e": "220 × 75% = 165.",
+"e": "160 × 75% = 120.",
 "mix": 1
 },
 {
@@ -1414,9 +3638,9 @@ window.EKSTRA=[
 "q": "Tiga nilai: 83, 87, 84. Agar rata-rata empat nilai menjadi 85, nilai keempat…",
 "o": [
 "86",
-"102",
-"110",
 "78",
+"102",
+"94",
 "95"
 ],
 "a": 0,
@@ -1427,77 +3651,45 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Soal cerita",
 "s": "rata-rata",
-"q": "Tiga nilai: 57, 75, 65. Agar rata-rata empat nilai menjadi 66, nilai keempat…",
+"q": "Tiga nilai: 69, 87, 77. Agar rata-rata empat nilai menjadi 78, nilai keempat…",
 "o": [
-"67",
-"85",
-"74",
-"73",
-"55"
+"79",
+"100",
+"86",
+"87",
+"93"
 ],
 "a": 0,
-"e": "4 × 66 − 197 = 67.",
+"e": "4 × 78 − 233 = 79.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Soal cerita",
 "s": "rata-rata",
-"q": "Tiga nilai: 68, 72, 69. Agar rata-rata empat nilai menjadi 70, nilai keempat…",
+"q": "Tiga nilai: 72, 76, 73. Agar rata-rata empat nilai menjadi 74, nilai keempat…",
 "o": [
-"71",
-"78",
-"92",
-"57",
-"64"
-],
-"a": 0,
-"e": "4 × 70 − 209 = 71.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "rata-rata",
-"q": "Tiga nilai: 58, 76, 66. Agar rata-rata empat nilai menjadi 67, nilai keempat…",
-"o": [
+"75",
+"61",
+"82",
 "68",
-"56",
-"74",
-"80",
-"75"
+"96"
 ],
 "a": 0,
-"e": "4 × 67 − 200 = 68.",
+"e": "4 × 74 − 221 = 75.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Soal cerita",
 "s": "rata-rata",
-"q": "Tiga nilai: 64, 70, 66. Agar rata-rata empat nilai menjadi 67, nilai keempat…",
-"o": [
-"68",
-"74",
-"80",
-"62",
-"56"
-],
-"a": 0,
-"e": "4 × 67 − 200 = 68.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Soal cerita",
-"s": "rata-rata",
-"q": "Tiga nilai: 66, 70, 67. Agar rata-rata empat nilai menjadi 68, nilai keempat…",
+"q": "Tiga nilai: 61, 75, 67. Agar rata-rata empat nilai menjadi 68, nilai keempat…",
 "o": [
 "69",
+"75",
+"57",
 "81",
-"87",
-"76",
-"75"
+"76"
 ],
 "a": 0,
 "e": "4 × 68 − 203 = 69.",
@@ -1507,12 +3699,108 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Soal cerita",
 "s": "rata-rata",
-"q": "Tiga nilai: 78, 92, 84. Agar rata-rata empat nilai menjadi 85, nilai keempat…",
+"q": "Tiga nilai: 76, 88, 81. Agar rata-rata empat nilai menjadi 82, nilai keempat…",
+"o": [
+"83",
+"91",
+"107",
+"75",
+"99"
+],
+"a": 0,
+"e": "4 × 82 − 245 = 83.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 67, 71, 68. Agar rata-rata empat nilai menjadi 69, nilai keempat…",
+"o": [
+"70",
+"84",
+"91",
+"78",
+"56"
+],
+"a": 0,
+"e": "4 × 69 − 206 = 70.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 68, 80, 73. Agar rata-rata empat nilai menjadi 74, nilai keempat…",
+"o": [
+"75",
+"83",
+"68",
+"89",
+"96"
+],
+"a": 0,
+"e": "4 × 74 − 221 = 75.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 79, 91, 84. Agar rata-rata empat nilai menjadi 85, nilai keempat…",
 "o": [
 "86",
+"95",
+"102",
 "110",
+"94"
+],
+"a": 0,
+"e": "4 × 85 − 254 = 86.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 69, 77, 72. Agar rata-rata empat nilai menjadi 73, nilai keempat…",
+"o": [
+"74",
+"82",
+"95",
+"81",
+"67"
+],
+"a": 0,
+"e": "4 × 73 − 218 = 74.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 71, 85, 77. Agar rata-rata empat nilai menjadi 78, nilai keempat…",
+"o": [
+"79",
+"86",
+"93",
+"100",
+"65"
+],
+"a": 0,
+"e": "4 × 78 − 233 = 79.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 81, 89, 84. Agar rata-rata empat nilai menjadi 85, nilai keempat…",
+"o": [
+"86",
 "95",
 "94",
+"110",
 "102"
 ],
 "a": 0,
@@ -1523,167 +3811,151 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Soal cerita",
 "s": "rata-rata",
-"q": "Tiga nilai: 76, 84, 79. Agar rata-rata empat nilai menjadi 80, nilai keempat…",
+"q": "Tiga nilai: 78, 84, 80. Agar rata-rata empat nilai menjadi 81, nilai keempat…",
 "o": [
-"81",
-"65",
-"90",
+"82",
+"98",
+"106",
+"74",
+"90"
+],
+"a": 0,
+"e": "4 × 81 − 242 = 82.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 62, 70, 65. Agar rata-rata empat nilai menjadi 66, nilai keempat…",
+"o": [
+"67",
+"85",
 "73",
-"105"
+"55",
+"79"
 ],
 "a": 0,
-"e": "4 × 80 − 239 = 81.",
+"e": "4 × 66 − 197 = 67.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 304; y = keliling persegi panjang 19 × 16. Hubungan yang benar…",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 72, 78, 74. Agar rata-rata empat nilai menjadi 75, nilai keempat…",
 "o": [
-"x > y",
-"x < y",
-"x = y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
+"76",
+"62",
+"69",
+"90",
+"97"
 ],
 "a": 0,
-"e": "y = 2(19+16) = 70.",
+"e": "4 × 75 − 224 = 76.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 43; y = keliling persegi panjang 14 × 23. Hubungan yang benar…",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 58, 74, 65. Agar rata-rata empat nilai menjadi 66, nilai keempat…",
 "o": [
-"x < y",
-"x > y",
-"x = y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
+"67",
+"55",
+"85",
+"73",
+"79"
 ],
 "a": 0,
-"e": "y = 2(14+23) = 74.",
+"e": "4 × 66 − 197 = 67.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 52; y = keliling persegi panjang 21 × 5. Hubungan yang benar…",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 73, 83, 77. Agar rata-rata empat nilai menjadi 78, nilai keempat…",
 "o": [
-"x = y",
-"x > y",
-"x < y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
+"79",
+"100",
+"87",
+"86",
+"93"
 ],
 "a": 0,
-"e": "y = 2(21+5) = 52.",
+"e": "4 × 78 − 233 = 79.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 19; y = keliling persegi panjang 8 × 3. Hubungan yang benar…",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 58, 72, 64. Agar rata-rata empat nilai menjadi 65, nilai keempat…",
 "o": [
-"x < y",
-"x > y",
-"x = y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
+"66",
+"78",
+"60",
+"72",
+"84"
 ],
 "a": 0,
-"e": "y = 2(8+3) = 22.",
+"e": "4 × 65 − 194 = 66.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 22; y = keliling persegi panjang 8 × 3. Hubungan yang benar…",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 73, 89, 80. Agar rata-rata empat nilai menjadi 81, nilai keempat…",
 "o": [
-"x = y",
-"x > y",
-"x < y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
+"82",
+"106",
+"74",
+"90",
+"66"
 ],
 "a": 0,
-"e": "y = 2(8+3) = 22.",
+"e": "4 × 81 − 242 = 82.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 36; y = keliling persegi panjang 14 × 19. Hubungan yang benar…",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 62, 76, 68. Agar rata-rata empat nilai menjadi 69, nilai keempat…",
 "o": [
-"x < y",
-"x > y",
-"x = y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
+"70",
+"77",
+"84",
+"78",
+"91"
 ],
 "a": 0,
-"e": "y = 2(14+19) = 66.",
+"e": "4 × 69 − 206 = 70.",
 "mix": 1
 },
 {
 "c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 52; y = keliling persegi panjang 13 × 4. Hubungan yang benar…",
+"t": "Soal cerita",
+"s": "rata-rata",
+"q": "Tiga nilai: 64, 76, 69. Agar rata-rata empat nilai menjadi 70, nilai keempat…",
 "o": [
-"x > y",
-"x < y",
-"x = y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
+"71",
+"57",
+"64",
+"85",
+"92"
 ],
 "a": 0,
-"e": "y = 2(13+4) = 34.",
+"e": "4 × 70 − 209 = 71.",
 "mix": 1
 },
 {
 "c": "TIU",
 "t": "Perbandingan kuantitatif",
 "s": "x dan y",
-"q": "x = 38; y = keliling persegi panjang 15 × 14. Hubungan yang benar…",
-"o": [
-"x < y",
-"x > y",
-"x = y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
-],
-"a": 0,
-"e": "y = 2(15+14) = 58.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 66; y = keliling persegi panjang 4 × 29. Hubungan yang benar…",
-"o": [
-"x = y",
-"x > y",
-"x < y",
-"2x = y",
-"Hubungan tidak dapat ditentukan"
-],
-"a": 0,
-"e": "y = 2(4+29) = 66.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Perbandingan kuantitatif",
-"s": "x dan y",
-"q": "x = 45; y = keliling persegi panjang 29 × 10. Hubungan yang benar…",
+"q": "x = 44; y = keliling persegi panjang 15 × 24. Hubungan yang benar…",
 "o": [
 "x < y",
 "x > y",
@@ -1692,7 +3964,391 @@ window.EKSTRA=[
 "Hubungan tidak dapat ditentukan"
 ],
 "a": 0,
-"e": "y = 2(29+10) = 78.",
+"e": "y = 2(15+24) = 78.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 42; y = keliling persegi panjang 17 × 4. Hubungan yang benar…",
+"o": [
+"x = y",
+"x > y",
+"x < y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(17+4) = 42.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 104; y = keliling persegi panjang 22 × 30. Hubungan yang benar…",
+"o": [
+"x = y",
+"x > y",
+"x < y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(22+30) = 104.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 90; y = keliling persegi panjang 16 × 29. Hubungan yang benar…",
+"o": [
+"x = y",
+"x > y",
+"x < y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(16+29) = 90.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 60; y = keliling persegi panjang 23 × 7. Hubungan yang benar…",
+"o": [
+"x = y",
+"x > y",
+"x < y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(23+7) = 60.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 190; y = keliling persegi panjang 19 × 10. Hubungan yang benar…",
+"o": [
+"x > y",
+"x < y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(19+10) = 58.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 62; y = keliling persegi panjang 19 × 12. Hubungan yang benar…",
+"o": [
+"x = y",
+"x > y",
+"x < y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(19+12) = 62.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 255; y = keliling persegi panjang 17 × 15. Hubungan yang benar…",
+"o": [
+"x > y",
+"x < y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(17+15) = 64.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 100; y = keliling persegi panjang 4 × 25. Hubungan yang benar…",
+"o": [
+"x > y",
+"x < y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(4+25) = 58.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 20; y = keliling persegi panjang 7 × 4. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(7+4) = 22.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 56; y = keliling persegi panjang 2 × 26. Hubungan yang benar…",
+"o": [
+"x = y",
+"x > y",
+"x < y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(2+26) = 56.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 64; y = keliling persegi panjang 4 × 16. Hubungan yang benar…",
+"o": [
+"x > y",
+"x < y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(4+16) = 40.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 120; y = keliling persegi panjang 15 × 8. Hubungan yang benar…",
+"o": [
+"x > y",
+"x < y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(15+8) = 46.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 390; y = keliling persegi panjang 26 × 15. Hubungan yang benar…",
+"o": [
+"x > y",
+"x < y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(26+15) = 82.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 29; y = keliling persegi panjang 20 × 8. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(20+8) = 56.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 17; y = keliling persegi panjang 2 × 13. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(2+13) = 30.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 32; y = keliling persegi panjang 14 × 12. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(14+12) = 52.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 47; y = keliling persegi panjang 22 × 23. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(22+23) = 90.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 78; y = keliling persegi panjang 25 × 14. Hubungan yang benar…",
+"o": [
+"x = y",
+"x > y",
+"x < y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(25+14) = 78.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 40; y = keliling persegi panjang 27 × 4. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(27+4) = 62.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 39; y = keliling persegi panjang 7 × 25. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(7+25) = 64.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 31; y = keliling persegi panjang 2 × 21. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(2+21) = 46.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 22; y = keliling persegi panjang 13 × 8. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(13+8) = 42.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 330; y = keliling persegi panjang 15 × 22. Hubungan yang benar…",
+"o": [
+"x > y",
+"x < y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(15+22) = 74.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Perbandingan kuantitatif",
+"s": "x dan y",
+"q": "x = 28; y = keliling persegi panjang 16 × 4. Hubungan yang benar…",
+"o": [
+"x < y",
+"x > y",
+"x = y",
+"2x = y",
+"Hubungan tidak dapat ditentukan"
+],
+"a": 0,
+"e": "y = 2(16+4) = 40.",
 "mix": 1
 },
 {
@@ -1891,160 +4547,240 @@ window.EKSTRA=[
 "c": "TIU",
 "t": "Analitis",
 "s": "urutan",
-"q": "Fajar lebih tinggi daripada Andi. Gita lebih tinggi daripada Budi. Budi lebih tinggi daripada Fajar. Andi lebih tinggi daripada Hadi. Siapa berada di urutan tertinggi ketiga?",
+"q": "Dewi lebih tinggi daripada Citra. Citra lebih tinggi daripada Budi. Gita lebih tinggi daripada Hadi. Hadi lebih tinggi daripada Dewi. Siapa berada di urutan tertinggi ketiga?",
 "o": [
-"Fajar",
+"Dewi",
 "Gita",
-"Budi",
-"Andi",
-"Hadi"
-],
-"a": 0,
-"e": "Urutan: Gita > Budi > Fajar > Andi > Hadi.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Citra lebih tinggi daripada Dewi. Budi lebih tinggi daripada Hadi. Andi lebih tinggi daripada Citra. Dewi lebih tinggi daripada Budi. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Dewi",
-"Andi",
-"Citra",
-"Budi",
-"Hadi"
-],
-"a": 0,
-"e": "Urutan: Andi > Citra > Dewi > Budi > Hadi.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Fajar lebih tinggi daripada Hadi. Hadi lebih tinggi daripada Eka. Eka lebih tinggi daripada Gita. Gita lebih tinggi daripada Citra. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Eka",
-"Fajar",
 "Hadi",
-"Gita",
-"Citra"
-],
-"a": 0,
-"e": "Urutan: Fajar > Hadi > Eka > Gita > Citra.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Fajar lebih tinggi daripada Hadi. Eka lebih tinggi daripada Fajar. Budi lebih tinggi daripada Eka. Hadi lebih tinggi daripada Citra. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Fajar",
-"Budi",
-"Eka",
-"Hadi",
-"Citra"
-],
-"a": 0,
-"e": "Urutan: Budi > Eka > Fajar > Hadi > Citra.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Hadi lebih tinggi daripada Andi. Dewi lebih tinggi daripada Gita. Budi lebih tinggi daripada Hadi. Andi lebih tinggi daripada Dewi. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Andi",
-"Budi",
-"Hadi",
-"Dewi",
-"Gita"
-],
-"a": 0,
-"e": "Urutan: Budi > Hadi > Andi > Dewi > Gita.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Budi lebih tinggi daripada Fajar. Eka lebih tinggi daripada Budi. Fajar lebih tinggi daripada Hadi. Hadi lebih tinggi daripada Citra. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Fajar",
-"Eka",
-"Budi",
-"Hadi",
-"Citra"
-],
-"a": 0,
-"e": "Urutan: Eka > Budi > Fajar > Hadi > Citra.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Andi lebih tinggi daripada Budi. Dewi lebih tinggi daripada Citra. Budi lebih tinggi daripada Hadi. Hadi lebih tinggi daripada Dewi. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Hadi",
-"Andi",
-"Budi",
-"Dewi",
-"Citra"
-],
-"a": 0,
-"e": "Urutan: Andi > Budi > Hadi > Dewi > Citra.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Andi lebih tinggi daripada Budi. Fajar lebih tinggi daripada Gita. Budi lebih tinggi daripada Fajar. Gita lebih tinggi daripada Citra. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Fajar",
-"Andi",
-"Budi",
-"Gita",
-"Citra"
-],
-"a": 0,
-"e": "Urutan: Andi > Budi > Fajar > Gita > Citra.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Fajar lebih tinggi daripada Andi. Gita lebih tinggi daripada Dewi. Andi lebih tinggi daripada Gita. Dewi lebih tinggi daripada Budi. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Gita",
-"Fajar",
-"Andi",
-"Dewi",
-"Budi"
-],
-"a": 0,
-"e": "Urutan: Fajar > Andi > Gita > Dewi > Budi.",
-"mix": 1
-},
-{
-"c": "TIU",
-"t": "Analitis",
-"s": "urutan",
-"q": "Eka lebih tinggi daripada Citra. Andi lebih tinggi daripada Eka. Dewi lebih tinggi daripada Andi. Citra lebih tinggi daripada Budi. Siapa berada di urutan tertinggi ketiga?",
-"o": [
-"Eka",
-"Dewi",
-"Andi",
 "Citra",
 "Budi"
 ],
 "a": 0,
-"e": "Urutan: Dewi > Andi > Eka > Citra > Budi.",
+"e": "Urutan: Gita > Hadi > Dewi > Citra > Budi.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Hadi lebih tinggi daripada Budi. Budi lebih tinggi daripada Fajar. Dewi lebih tinggi daripada Hadi. Fajar lebih tinggi daripada Eka. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Budi",
+"Dewi",
+"Hadi",
+"Fajar",
+"Eka"
+],
+"a": 0,
+"e": "Urutan: Dewi > Hadi > Budi > Fajar > Eka.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Gita lebih tinggi daripada Dewi. Eka lebih tinggi daripada Budi. Budi lebih tinggi daripada Gita. Hadi lebih tinggi daripada Eka. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Budi",
+"Hadi",
+"Eka",
+"Gita",
+"Dewi"
+],
+"a": 0,
+"e": "Urutan: Hadi > Eka > Budi > Gita > Dewi.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Fajar lebih tinggi daripada Citra. Citra lebih tinggi daripada Budi. Budi lebih tinggi daripada Andi. Gita lebih tinggi daripada Fajar. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Citra",
+"Gita",
+"Fajar",
+"Budi",
+"Andi"
+],
+"a": 0,
+"e": "Urutan: Gita > Fajar > Citra > Budi > Andi.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Hadi lebih tinggi daripada Gita. Citra lebih tinggi daripada Hadi. Budi lebih tinggi daripada Eka. Gita lebih tinggi daripada Budi. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Gita",
+"Citra",
+"Hadi",
+"Budi",
+"Eka"
+],
+"a": 0,
+"e": "Urutan: Citra > Hadi > Gita > Budi > Eka.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Fajar lebih tinggi daripada Budi. Budi lebih tinggi daripada Gita. Hadi lebih tinggi daripada Eka. Gita lebih tinggi daripada Hadi. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Gita",
+"Fajar",
+"Budi",
+"Hadi",
+"Eka"
+],
+"a": 0,
+"e": "Urutan: Fajar > Budi > Gita > Hadi > Eka.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Eka lebih tinggi daripada Gita. Gita lebih tinggi daripada Hadi. Fajar lebih tinggi daripada Eka. Hadi lebih tinggi daripada Budi. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Gita",
+"Fajar",
+"Eka",
+"Hadi",
+"Budi"
+],
+"a": 0,
+"e": "Urutan: Fajar > Eka > Gita > Hadi > Budi.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Budi lebih tinggi daripada Dewi. Fajar lebih tinggi daripada Budi. Dewi lebih tinggi daripada Citra. Citra lebih tinggi daripada Hadi. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Dewi",
+"Fajar",
+"Budi",
+"Citra",
+"Hadi"
+],
+"a": 0,
+"e": "Urutan: Fajar > Budi > Dewi > Citra > Hadi.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Fajar lebih tinggi daripada Citra. Citra lebih tinggi daripada Eka. Andi lebih tinggi daripada Gita. Gita lebih tinggi daripada Fajar. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Fajar",
+"Andi",
+"Gita",
+"Citra",
+"Eka"
+],
+"a": 0,
+"e": "Urutan: Andi > Gita > Fajar > Citra > Eka.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Gita lebih tinggi daripada Hadi. Eka lebih tinggi daripada Budi. Budi lebih tinggi daripada Citra. Citra lebih tinggi daripada Gita. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Citra",
+"Eka",
+"Budi",
+"Gita",
+"Hadi"
+],
+"a": 0,
+"e": "Urutan: Eka > Budi > Citra > Gita > Hadi.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Gita lebih tinggi daripada Fajar. Dewi lebih tinggi daripada Citra. Fajar lebih tinggi daripada Andi. Citra lebih tinggi daripada Gita. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Gita",
+"Dewi",
+"Citra",
+"Fajar",
+"Andi"
+],
+"a": 0,
+"e": "Urutan: Dewi > Citra > Gita > Fajar > Andi.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Budi lebih tinggi daripada Hadi. Hadi lebih tinggi daripada Eka. Dewi lebih tinggi daripada Andi. Andi lebih tinggi daripada Budi. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Budi",
+"Dewi",
+"Andi",
+"Hadi",
+"Eka"
+],
+"a": 0,
+"e": "Urutan: Dewi > Andi > Budi > Hadi > Eka.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Hadi lebih tinggi daripada Eka. Gita lebih tinggi daripada Fajar. Citra lebih tinggi daripada Gita. Eka lebih tinggi daripada Citra. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Citra",
+"Hadi",
+"Eka",
+"Gita",
+"Fajar"
+],
+"a": 0,
+"e": "Urutan: Hadi > Eka > Citra > Gita > Fajar.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Fajar lebih tinggi daripada Dewi. Hadi lebih tinggi daripada Fajar. Gita lebih tinggi daripada Hadi. Dewi lebih tinggi daripada Citra. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Fajar",
+"Gita",
+"Hadi",
+"Dewi",
+"Citra"
+],
+"a": 0,
+"e": "Urutan: Gita > Hadi > Fajar > Dewi > Citra.",
+"mix": 1
+},
+{
+"c": "TIU",
+"t": "Analitis",
+"s": "urutan",
+"q": "Hadi lebih tinggi daripada Eka. Budi lebih tinggi daripada Andi. Andi lebih tinggi daripada Citra. Eka lebih tinggi daripada Budi. Siapa berada di urutan tertinggi ketiga?",
+"o": [
+"Budi",
+"Hadi",
+"Eka",
+"Andi",
+"Citra"
+],
+"a": 0,
+"e": "Urutan: Hadi > Eka > Budi > Andi > Citra.",
 "mix": 1
 },
 {

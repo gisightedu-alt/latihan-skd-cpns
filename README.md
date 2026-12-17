@@ -13,3 +13,8 @@ Tanpa `config.js` terisi, web berjalan dalam mode lokal (per perangkat, tanpa ka
 
 ## Menambah soal
 `tambahan.js`: [topik, subtopik, soal, [jawaban benar, 4 pengecoh], pembahasan]
+
+## Try Out
+Menu "Try Out": 3 paket TWK, 3 paket TIU, 3 paket TKP, masing-masing 110 soal, tanpa soal yang sama antarpaket, waktu 100 menit.
+Paket dibentuk otomatis dari seluruh bank soal. Menambah soal ke bank akan menggeser isi paket.
+File: tryout.js (logika), tambah3.js (soal TWK dan TKP tambahan hasil pola).
